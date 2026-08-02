@@ -1,6 +1,6 @@
 # FDC32 — Feedback Diffusion Checksum
 
-A checksum algorithm that detects corruption and corrects it. Built in C++, delivered through a Telegram Bot API.
+A checksum algorithm that detects corruption and corrects it. Built in C++, delivered through a Telegram Bot.
 
 FDC32 started from a simple observation: CRC32 tells you something is wrong, but it doesn't tell you where, and it can't do anything about it. You're stuck requesting a retransmission, assuming one is even available. That's a problem in any context where bandwidth costs money, latency matters, or the original data source is gone.
 
@@ -66,7 +66,7 @@ This is an architectural guarantee, not a configuration choice. The processing p
 
 ## Getting Started
 
-The FDC32 algorithm is exposed through a Black Box API. You send data in, you get a checksum back. The internal implementation is not exposed.
+I built this myself and I'm keeping the core closed for now. The API is how I'm making it available. You send data in, you get a checksum back.
 
 **Test the bot** — Send any file to [@fdc_checksum_bot](https://t.me/fdc_checksum_bot) on Telegram. You'll receive an FDC32 hash instantly. No registration, no account, no cost.
 
@@ -80,10 +80,10 @@ Other commands: `/start` to initialize, `/help` for usage info, `/balance` to ch
 
 ## Enterprise
 
-For on-premise deployment, volume pricing, custom integrations (REST API, SDK bindings, direct library access), or extended-precision variants (FDC64), open an issue or contact the maintainer through the bot.
+For on-premise deployment, volume pricing, custom integrations (REST API, SDK bindings, direct library access), or extended-precision variants (FDC64), open an issue or reach out through the bot.
 
 ---
 
 ## License
 
-FDC32 is proprietary software. The algorithm and its implementation are protected intellectual property. API access is granted under the terms of service purchased with your API key. Unauthorized reproduction, reverse engineering, or redistribution is prohibited.
+I wrote this algorithm and I'm not releasing the source code at this point. API access is granted under the terms of service purchased with your API key. Unauthorized reproduction, reverse engineering, or redistribution is not permitted.
